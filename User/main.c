@@ -108,7 +108,6 @@ static void Alert(void)
     GPIO_ResetBits(GPIOA, GPIO_Pin_8);
 }
 
-/* 与参考工程Buzzer()同为响500ms停500ms，但可被模式键打断。 */
 static uint8_t BeepWithKey(void)
 {
     GPIO_SetBits(GPIOA, GPIO_Pin_8);
